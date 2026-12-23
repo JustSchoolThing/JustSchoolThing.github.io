@@ -1,8 +1,16 @@
-body{margin:0;font-family:sans-serif;line-height:1.6;background:#0b1f3f;color:#fff;text-align:center}
-nav{background:#06132b;padding:12px}
-nav a{color:#bcd4ff;margin:0 8px;display:inline-block}
-nav a[aria-current]{color:#fff;font-weight:bold}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:sans-serif;line-height:1.6;background:linear-gradient(#0b1f3f,#06132b) fixed;color:#fff;text-align:center}
+nav{background:#06132b;padding:12px;position:sticky;top:0;border-bottom:1px solid #1f3a6b}
+nav a{color:#bcd4ff;margin:0 8px;display:inline-block;text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+nav a:hover{color:#fff}
+nav a[aria-current]{color:#fff;font-weight:bold;border-color:#4a7bd0}
 main{max-width:480px;margin:auto;padding:16px}
-img{display:block;max-width:100%;margin:16px auto;border-radius:12px}
+img,video{display:block;max-width:100%;margin:16px auto;border-radius:12px;box-shadow:0 4px 16px #0006}
+section,form{background:#10294f;border-radius:12px;padding:8px 16px;margin:12px 0}
+form{padding:16px;text-align:left}
 .logo{width:120px;border-radius:50%}
-input,button{display:block;box-sizing:border-box;width:100%;padding:12px;margin:4px 0 16px;font-size:16px}
+label{display:block}
+input,button{display:block;box-sizing:border-box;width:100%;padding:12px;margin:4px 0 16px;font-size:16px;border:1px solid #4a7bd0;border-radius:8px}
+button{background:#4a7bd0;color:#fff;border:0;font-weight:bold;cursor:pointer}
+button:hover{background:#5d8de0}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #ffc83d}
